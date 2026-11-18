@@ -15,6 +15,7 @@ vim.g.lazyvim_cmp = "blink.cmp"
 vim.g.ai_cmp = false
 
 local opt = vim.opt
+
 opt.title = true
 opt.number = true
 opt.relativenumber = true

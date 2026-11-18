@@ -24,6 +24,7 @@ return {
         cuda = { "clang_format" },
 
         cmake = { "cmake_format" },
+        python = { "ruff_format", "ruff_organize_imports" },
       },
     },
   },
