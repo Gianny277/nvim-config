@@ -3,8 +3,10 @@
 require("config.lazy")
 
 vim.diagnostic.config({
-  virtual_text = true, -- zeigt Fehler direkt im Code
+  -- virtual_text = true, -- enable inline diagnostics if preferred
   signs = true,
   underline = true,
   update_in_insert = false,
 })
+
+vim.cmd("syntax on")

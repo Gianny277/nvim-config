@@ -1,8 +1,20 @@
 return {
   {
+    "folke/noice.nvim",
+    opts = {
+      lsp = {
+        progress = {
+          enabled = false,
+        },
+      },
+    },
+  },
+  {
     "stevearc/conform.nvim",
 
     opts = {
+      formatters = {},
+
       formatters_by_ft = {
         lua = { "stylua" },
 
@@ -15,8 +27,6 @@ return {
         css = { "biome" },
         html = { "biome" },
 
-        go = { "goimports", "gofumpt" },
-
         c = { "clang_format" },
         cpp = { "clang_format" },
         objc = { "clang_format" },
@@ -24,7 +34,7 @@ return {
         cuda = { "clang_format" },
 
         cmake = { "cmake_format" },
-        python = { "ruff_format", "ruff_organize_imports" },
+        python = { "ruff_organize_imports", "ruff_format" },
       },
     },
   },

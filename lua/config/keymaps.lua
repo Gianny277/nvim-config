@@ -4,12 +4,16 @@
 
 vim.keymap.set("i", "<M-BS>", "<C-w>")
 
-vim.keymap.set("n", "<leader>r", function()
-  vim.cmd("w") -- save
-  vim.cmd("!go run .")
-end, { desc = "Run Go project" })
+-- Go commands, kept here for easy restoration if needed:
+-- vim.keymap.set("n", "<leader>r", function()
+--   vim.cmd("write")
+--   vim.cmd("!go run .")
+-- end, { desc = "Run Go project" })
+--
+-- vim.api.nvim_create_user_command("GoRun", function()
+--   vim.cmd("write")
+--   vim.cmd("!go run .")
+-- end, { desc = "Run current Go module" })
 
-vim.api.nvim_create_user_command("GoRun", function()
-  vim.cmd("w") -- save file
-  vim.cmd("!go run .")
-end, { desc = "Run current Go module" })
+local opts = { noremap = true, silent = true }
+vim.api.nvim_set_keymap("n", "<Leader>nf", ":lua require('neogen').generate()<CR>", opts)

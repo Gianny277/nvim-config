@@ -21,7 +21,7 @@ return {
     "folke/snacks.nvim",
     opts = {
       lazygit = {
-        -- echtes UI upgrade
+        -- UI changes
         border = "rounded",
         width = 0.92,
         height = 0.92,

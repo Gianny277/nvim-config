@@ -1,48 +1,21 @@
 -- Options are automatically loaded before lazy.nvim startup
--- Default options that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/options.lua
+-- Default options that are always set:
+-- https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/options.lua
 -- Add any additional options here
---
-vim.g.mapleader = " "
-vim.g.maplocalleader = " "
-
--- Provider deaktivieren (spart Startup-Zeit)
-vim.g.loaded_perl_provider = 0
-vim.g.loaded_ruby_provider = 0
-vim.g.loaded_node_provider = 0
-vim.g.loaded_python3_provider = 0
-vim.g.lazyvim_cmp = "blink.cmp"
-
-vim.g.ai_cmp = false
 
 local opt = vim.opt
+-- ── UI ──────────────────────────────────────────────────
+opt.scrolloff = 4 -- Distance from Cursor to Screen Edge
+opt.sidescrolloff = 8 -- Distance from Cursor to Screen Edge
+opt.pumheight = 10 -- Max Height of Popup Menu
+opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
 
-opt.title = true
-opt.number = true
-opt.relativenumber = true
+-- ── Input/Timing ────────────────────────────────────
+opt.timeoutlen = 300 -- wait time for mapped Sequences to complete
+-- ── Clipboard ───────────────────────────────────────────
+opt.clipboard = "unnamedplus" -- Change Clipbboard to Sys
+-- ── Files ────────────────────────────────────────────
+opt.swapfile = false -- No Swap Files
 
-opt.mouse = "a"
-
-opt.ignorecase = true
-opt.smartcase = true
-
-opt.updatetime = 200
-opt.timeoutlen = 300
-
-opt.termguicolors = true
-
-opt.splitright = true
-opt.splitbelow = true
-
-opt.scrolloff = 8
-
-opt.signcolumn = "yes"
-
-opt.clipboard = "unnamedplus"
-
-opt.swapfile = false
-opt.backup = false
-opt.undofile = true
-
-opt.completeopt = { "menu", "menuone", "noselect" }
-
-opt.cursorline = true
+-- ── Spelling Check ─────────────────────────────────────
+opt.spelllang = { "de", "en" }
