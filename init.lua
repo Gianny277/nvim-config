@@ -3,10 +3,10 @@
 require("config.lazy")
 
 vim.diagnostic.config({
-  -- virtual_text = true, -- enable inline diagnostics if preferred
+  virtual_text = true,
   signs = true,
   underline = true,
   update_in_insert = false,
 })
-
+vim.opt.smartindent = true
 vim.cmd("syntax on")

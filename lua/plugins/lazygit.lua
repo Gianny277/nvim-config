@@ -5,33 +5,13 @@ return {
     keys = {
       {
         "<leader>gg",
-        function()
-          vim.cmd("LazyGit")
-        end,
+        "<cmd>LazyGit<cr>",
         desc = "LazyGit (Git UI)",
       },
     },
     config = function()
-      vim.g.lazygit_floating_window_winblend = 0 -- kein transparency blur
+      vim.g.lazygit_floating_window_winblend = 0
       vim.g.lazygit_floating_window_scaling_factor = 0.95
     end,
-  },
-
-  {
-    "folke/snacks.nvim",
-    opts = {
-      lazygit = {
-        -- UI changes
-        border = "rounded",
-        width = 0.92,
-        height = 0.92,
-        backdrop = 60,
-        winblend = 0,
-
-        -- optional: centered layout tuning
-        relative = "editor",
-        style = "minimal",
-      },
-    },
   },
 }
